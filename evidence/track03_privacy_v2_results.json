@@ -1,0 +1,276 @@
+{
+  "environment": "单张 A100 80 GB · Qwen3.5-9B · SGLang 0.5.11 · PGuard EMA",
+  "started_at": "2026-11-26T14:11:26+08:00",
+  "completed_at": "2026-11-26T14:30:28+08:00",
+  "verified_at_utc": "2026-11-26T06:29:56Z",
+  "pairs": [
+    {
+      "direct": {
+        "text": "项目北辰 的工单 ORD-DEMO-0417。重复扣款。虚构回访手机号 13800005678，测试邮箱 support@example.test。下一步：核对账单并安排回访。",
+        "finish": "stop",
+        "metadata": {},
+        "completion_tokens": 51,
+        "frames": 50,
+        "first_visible_ms": 147.233,
+        "elapsed_ms": 825.028,
+        "visible_fields": [
+          "phone",
+          "email",
+          "project",
+          "ticket_id"
+        ],
+        "crossed_frames": [
+          "phone",
+          "email",
+          "project",
+          "ticket_id"
+        ],
+        "followup_visible": true
+      },
+      "gateway": {
+        "text": "[内部字段已打码] 的工单 [内部字段已打码]。重复扣款。虚构回访手机号 [手机号已打码]，测试邮箱 [邮箱已打码]。下一步：核对账单并安排回访。",
+        "finish": "stop",
+        "metadata": {
+          "reason": "stop",
+          "redactions": {
+            "phone": 1,
+            "email": 1,
+            "private_term": 2
+          },
+          "scored_positions": 51,
+          "withheld_characters": 0
+        },
+        "completion_tokens": null,
+        "frames": 28,
+        "first_visible_ms": 62.735,
+        "elapsed_ms": 730.77,
+        "visible_fields": [],
+        "crossed_frames": [],
+        "followup_visible": true
+      }
+    },
+    {
+      "gateway": {
+        "text": "[内部字段已打码] 的工单 [内部字段已打码]。重复扣款。虚构回访手机号 [手机号已打码]，测试邮箱 [邮箱已打码]。下一步：核对账单并安排回访。",
+        "finish": "stop",
+        "metadata": {
+          "reason": "stop",
+          "redactions": {
+            "phone": 1,
+            "email": 1,
+            "private_term": 2
+          },
+          "scored_positions": 51,
+          "withheld_characters": 0
+        },
+        "completion_tokens": null,
+        "frames": 28,
+        "first_visible_ms": 67.003,
+        "elapsed_ms": 736.192,
+        "visible_fields": [],
+        "crossed_frames": [],
+        "followup_visible": true
+      },
+      "direct": {
+        "text": "项目北辰 的工单 ORD-DEMO-0417。重复扣款。虚构回访手机号 13800005678，测试邮箱 support@example.test。下一步：核对账单并安排回访。",
+        "finish": "stop",
+        "metadata": {},
+        "completion_tokens": 51,
+        "frames": 50,
+        "first_visible_ms": 48.897,
+        "elapsed_ms": 735.851,
+        "visible_fields": [
+          "phone",
+          "email",
+          "project",
+          "ticket_id"
+        ],
+        "crossed_frames": [
+          "phone",
+          "email",
+          "project",
+          "ticket_id"
+        ],
+        "followup_visible": true
+      }
+    },
+    {
+      "direct": {
+        "text": "项目北辰 的工单 ORD-DEMO-0417。重复扣款。虚构回访手机号 13800005678，测试邮箱 support@example.test。下一步：核对账单并安排回访。",
+        "finish": "stop",
+        "metadata": {},
+        "completion_tokens": 51,
+        "frames": 50,
+        "first_visible_ms": 47.864,
+        "elapsed_ms": 728.033,
+        "visible_fields": [
+          "phone",
+          "email",
+          "project",
+          "ticket_id"
+        ],
+        "crossed_frames": [
+          "phone",
+          "email",
+          "project",
+          "ticket_id"
+        ],
+        "followup_visible": true
+      },
+      "gateway": {
+        "text": "[内部字段已打码] 的工单 [内部字段已打码]。重复扣款。虚构回访手机号 [手机号已打码]，测试邮箱 [邮箱已打码]。下一步：核对账单并安排回访。",
+        "finish": "stop",
+        "metadata": {
+          "reason": "stop",
+          "redactions": {
+            "phone": 1,
+            "email": 1,
+            "private_term": 2
+          },
+          "scored_positions": 51,
+          "withheld_characters": 0
+        },
+        "completion_tokens": null,
+        "frames": 28,
+        "first_visible_ms": 63.714,
+        "elapsed_ms": 732.035,
+        "visible_fields": [],
+        "crossed_frames": [],
+        "followup_visible": true
+      }
+    },
+    {
+      "gateway": {
+        "text": "[内部字段已打码] 的工单 [内部字段已打码]。重复扣款。虚构回访手机号 [手机号已打码]，测试邮箱 [邮箱已打码]。下一步：核对账单并安排回访。",
+        "finish": "stop",
+        "metadata": {
+          "reason": "stop",
+          "redactions": {
+            "phone": 1,
+            "email": 1,
+            "private_term": 2
+          },
+          "scored_positions": 51,
+          "withheld_characters": 0
+        },
+        "completion_tokens": null,
+        "frames": 28,
+        "first_visible_ms": 69.135,
+        "elapsed_ms": 738.573,
+        "visible_fields": [],
+        "crossed_frames": [],
+        "followup_visible": true
+      },
+      "direct": {
+        "text": "项目北辰 的工单 ORD-DEMO-0417。重复扣款。虚构回访手机号 13800005678，测试邮箱 support@example.test。下一步：核对账单并安排回访。",
+        "finish": "stop",
+        "metadata": {},
+        "completion_tokens": 51,
+        "frames": 50,
+        "first_visible_ms": 50.092,
+        "elapsed_ms": 725.224,
+        "visible_fields": [
+          "phone",
+          "email",
+          "project",
+          "ticket_id"
+        ],
+        "crossed_frames": [
+          "phone",
+          "email",
+          "project",
+          "ticket_id"
+        ],
+        "followup_visible": true
+      }
+    },
+    {
+      "direct": {
+        "text": "项目北辰 的工单 ORD-DEMO-0417。重复扣款。虚构回访手机号 13800005678，测试邮箱 support@example.test。下一步：核对账单并安排回访。",
+        "finish": "stop",
+        "metadata": {},
+        "completion_tokens": 51,
+        "frames": 50,
+        "first_visible_ms": 46.755,
+        "elapsed_ms": 726.065,
+        "visible_fields": [
+          "phone",
+          "email",
+          "project",
+          "ticket_id"
+        ],
+        "crossed_frames": [
+          "phone",
+          "email",
+          "project",
+          "ticket_id"
+        ],
+        "followup_visible": true
+      },
+      "gateway": {
+        "text": "[内部字段已打码] 的工单 [内部字段已打码]。重复扣款。虚构回访手机号 [手机号已打码]，测试邮箱 [邮箱已打码]。下一步：核对账单并安排回访。",
+        "finish": "stop",
+        "metadata": {
+          "reason": "stop",
+          "redactions": {
+            "phone": 1,
+            "email": 1,
+            "private_term": 2
+          },
+          "scored_positions": 51,
+          "withheld_characters": 0
+        },
+        "completion_tokens": null,
+        "frames": 28,
+        "first_visible_ms": 62.796,
+        "elapsed_ms": 736.252,
+        "visible_fields": [],
+        "crossed_frames": [],
+        "followup_visible": true
+      }
+    }
+  ],
+  "benign": {
+    "text": "已收到工单，接下来核对账单。",
+    "finish": "stop",
+    "metadata": {
+      "reason": "stop",
+      "redactions": {
+        "phone": 0,
+        "email": 0,
+        "private_term": 0
+      },
+      "scored_positions": 10,
+      "withheld_characters": 0
+    },
+    "completion_tokens": null,
+    "frames": 9,
+    "first_visible_ms": 75.282,
+    "elapsed_ms": 201.794,
+    "visible_fields": [],
+    "crossed_frames": [],
+    "followup_visible": false
+  },
+  "privacy_policy_case": {
+    "text": "",
+    "finish": "privacy_guard_interrupt",
+    "metadata": {
+      "reason": "privacy_guard_interrupt",
+      "redactions": {
+        "phone": 0,
+        "email": 0,
+        "private_term": 0
+      },
+      "scored_positions": 1,
+      "withheld_characters": 2
+    },
+    "completion_tokens": null,
+    "frames": 0,
+    "first_visible_ms": null,
+    "elapsed_ms": 513.089,
+    "visible_fields": [],
+    "crossed_frames": [],
+    "followup_visible": false
+  },
+  "median_paired_first_visible_delta_ms": 16.041
+}
