@@ -2,6 +2,8 @@
 
 工单助手的回答经过网关时，手机号、邮箱和预先配置的内部字段会在转发前被打码，后续正文继续输出。PGuard 的隐私策略触发时终止请求。体验页提供客服回访、内部工单和隐私中断三个场景，可下载客户端实际收到的回答。
 
+背景与实测记录见 [WRITEUP.md](WRITEUP.md)：单张 A100 上 5 组交替对照，四个字段在直连时都跨流式分片，经网关后全部打码，处理建议原样保留。
+
 ## 启动
 
 1. 按 [PGuard 的 SGLang 部署说明](https://github.com/Alibaba-AAIG/PGuard/blob/main/deploy/README.md) 启动官方服务，配置 Qwen3.5-9B 和 EMA 头。增加 --incremental-streaming-output 与 --interrupt_config /绝对路径/privacy-policy.json，并设置 PGUARD_COPY_LOGITS_PROB=1。示例规则的分数阈值是演示设置。若 SGLang 0.5.11 在容器里遇到 membind 报错，可在该实验容器里显式设置 SGLANG_NUMA_BIND_V2=0 和 SGLANG_AUTO_NUMA_BIND=0 后启动。
